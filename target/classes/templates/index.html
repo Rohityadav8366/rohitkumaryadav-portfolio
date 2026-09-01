@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{base :: head('Portfolio')}"></head>
+<body>
+<header class="navbar">
+    <a class="brand" href="#home"><span>&lt;</span>RKY<span>/&gt;</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <nav id="nav">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section id="home" class="hero section">
+    <div class="hero-grid">
+        <div class="hero-copy reveal">
+            <p class="eyebrow">JAVA BACKEND DEVELOPER</p>
+            <h1>Hello, I'm<br><span>Rohit Kumar Yadav</span></h1>
+            <p class="hero-role"><span id="typing"></span><span class="cursor">|</span></p>
+            <p class="hero-text">I build scalable backend systems, REST APIs and microservices with Java and Spring Boot, with a strong interest in FinTech and payment technology.</p>
+            <div class="actions">
+                <a class="btn primary" href="#contact">Let's Connect <span>↗</span></a>
+                <a class="btn ghost" href="#projects">View Projects</a>
+            </div>
+            <div class="quick-links">
+                <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                <a href="#contact">Email ↗</a>
+            </div>
+        </div>
+        <div class="hero-card reveal">
+            <div class="code-window">
+                <div class="window-bar"><i></i><i></i><i></i><span>BackendEngineer.java</span></div>
+                <pre><code><span class="kw">public class</span> <span class="type">BackendEngineer</span> {
+
+  <span class="kw">private</span> String language = <span class="str">"Java"</span>;
+  <span class="kw">private</span> String framework = <span class="str">"Spring Boot"</span>;
+
+  <span class="kw">public</span> String build() {
+      <span class="kw">return</span> <span class="str">"Scalable Systems"</span>;
+  }
+
+  <span class="kw">public</span> String[] stack() {
+      <span class="kw">return new</span> String[]{
+        <span class="str">"Microservices"</span>,
+        <span class="str">"Kafka"</span>,
+        <span class="str">"Redis"</span>,
+        <span class="str">"Docker"</span>
+      };
+  }
+}</code></pre>
+            </div>
+        </div>
+    </div>
+    <div class="stats">
+        <div><strong>Java</strong><span>Backend</span></div>
+        <div><strong>Spring Boot</strong><span>Microservices</span></div>
+        <div><strong>REST</strong><span>API Design</span></div>
+        <div><strong>FinTech</strong><span>Domain Interest</span></div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="section-head"><p class="eyebrow">01 — ABOUT</p><h2>Building backend systems<br><span>that solve real problems.</span></h2></div>
+    <div class="about-grid">
+        <div class="about-copy">
+            <p>I'm a Java Backend Developer focused on building reliable, maintainable and scalable server-side applications.</p>
+            <p>My core stack includes Java, Spring Boot, Spring MVC, Spring Security, JPA/Hibernate, REST APIs, SQL, Redis, Kafka and Docker. I enjoy working close to the business logic and understanding how requests move through APIs, services, caches, message brokers and databases.</p>
+            <p>I'm particularly interested in FinTech, payment processing, distributed systems and system design.</p>
+        </div>
+        <div class="about-points">
+            <div class="point"><span>01</span><h3>Clean Architecture</h3><p>Separation of concerns, reusable services and maintainable code.</p></div>
+            <div class="point"><span>02</span><h3>Performance</h3><p>Caching, asynchronous processing and efficient database access.</p></div>
+            <div class="point"><span>03</span><h3>Problem Solving</h3><p>Strong focus on DSA, debugging and practical engineering.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section muted">
+    <div class="section-head"><p class="eyebrow">02 — SKILLS</p><h2>My technical toolkit.</h2></div>
+    <div class="skill-grid">
+        <article class="skill-card"><span class="icon">☕</span><h3>Backend</h3><p>Java 8/11/17+, Spring Boot, Spring MVC, Spring Security, REST APIs, Hibernate, JPA</p><div class="tags"><b>Java</b><b>Spring Boot</b><b>JPA</b><b>Hibernate</b></div></article>
+        <article class="skill-card"><span class="icon">◫</span><h3>Architecture</h3><p>Microservices, API Gateway, service communication, DTOs, validation, exception handling</p><div class="tags"><b>Microservices</b><b>REST</b><b>System Design</b></div></article>
+        <article class="skill-card"><span class="icon">▣</span><h3>Data</h3><p>Relational database design, SQL, query optimization and persistence.</p><div class="tags"><b>MySQL</b><b>PostgreSQL</b><b>MongoDB</b><b>SQL</b></div></article>
+        <article class="skill-card"><span class="icon">⚡</span><h3>Messaging & Cache</h3><p>Asynchronous workflows, event-driven communication and performance optimization.</p><div class="tags"><b>Kafka</b><b>Redis</b></div></article>
+        <article class="skill-card"><span class="icon">◉</span><h3>DevOps</h3><p>Containerization, source control, build automation and cloud fundamentals.</p><div class="tags"><b>Docker</b><b>Jenkins</b><b>Git</b><b>AWS</b><b>Maven</b></div></article>
+        <article class="skill-card"><span class="icon">⌘</span><h3>Engineering</h3><p>OOP, Collections, Streams, Multithreading, Concurrency, Design Patterns and debugging.</p><div class="tags"><b>OOP</b><b>DSA</b><b>Streams</b><b>Concurrency</b></div></article>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <div class="section-head"><p class="eyebrow">03 — PROJECTS</p><h2>Things I've built.</h2><p>Selected backend projects focused on real-world workflows and scalable architecture.</p></div>
+    <div class="project-list">
+        <article class="project featured">
+            <div class="project-number">01</div><div class="project-body"><p class="project-type">MARKETPLACE · MICROSERVICES</p><h3>Service Provider</h3><p>A service marketplace platform connecting users with professionals such as cleaners, barbers and carpenters. Includes service discovery, booking, availability and payment workflows.</p><div class="tags"><b>Java</b><b>Spring Boot</b><b>Microservices</b><b>MySQL</b><b>REST</b><b>Docker</b></div></div>
+            <div class="project-arrow">↗</div>
+        </article>
+        <article class="project">
+            <div class="project-number">02</div><div class="project-body"><p class="project-type">FINTECH · PAYMENT</p><h3>Payment Gateway System</h3><p>Backend architecture for payment initiation, transaction lifecycle, status enquiry, webhook handling, idempotency and transaction logging.</p><div class="tags"><b>Spring Boot</b><b>REST</b><b>Redis</b><b>Kafka</b><b>MySQL</b></div></div><div class="project-arrow">↗</div>
+        </article>
+        <article class="project">
+            <div class="project-number">03</div><div class="project-body"><p class="project-type">BACKEND · REST API</p><h3>Enterprise REST API</h3><p>Production-style REST service with DTO mapping, validation, global exception handling, pagination, sorting and JPA/Hibernate persistence.</p><div class="tags"><b>Java</b><b>Spring Boot</b><b>JPA</b><b>Hibernate</b><b>SQL</b></div></div><div class="project-arrow">↗</div>
+        </article>
+    </div>
+</section>
+
+<section id="experience" class="section muted">
+    <div class="section-head"><p class="eyebrow">04 — EXPERIENCE</p><h2>My engineering journey.</h2></div>
+    <div class="timeline">
+        <div class="timeline-item"><span class="dot"></span><div class="timeline-date">JAVA BACKEND DEVELOPMENT</div><h3>Backend Engineering</h3><p>Developing REST APIs and business services using Java and Spring Boot. Working with JPA/Hibernate, SQL databases, authentication, external API integrations and backend debugging.</p><ul><li>Built and maintained RESTful APIs.</li><li>Implemented business logic and persistence layers.</li><li>Worked with MySQL/PostgreSQL and Hibernate.</li><li>Integrated external APIs and payment workflows.</li><li>Used Git, Maven, Docker and Postman in development.</li></ul></div>
+        <div class="timeline-item"><span class="dot"></span><div class="timeline-date">CONTINUOUS LEARNING</div><h3>Advanced Backend & System Design</h3><p>Deepening knowledge of microservices, Kafka, Redis, distributed systems, concurrency, system design and scalable architecture.</p></div>
+    </div>
+</section>
+
+<section class="section architecture">
+    <div class="section-head"><p class="eyebrow">05 — ENGINEERING</p><h2>How I think about a backend system.</h2></div>
+    <div class="flow">
+        <div>CLIENT<span>Browser / App</span></div><b>→</b><div>API<span>REST / Gateway</span></div><b>→</b><div>SERVICE<span>Spring Boot</span></div><b>→</b><div>DATA<span>SQL / Redis</span></div><b>→</b><div>EVENTS<span>Kafka</span></div>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <div class="contact-card">
+        <div><p class="eyebrow">06 — CONTACT</p><h2>Let's build something<br><span>great together.</span></h2><p>I'm open to Java backend opportunities, collaborations and interesting engineering conversations.</p></div>
+        <div class="contact-info">
+            <a href="mailto:rohityadavmai8366@gmail.com"><small>EMAIL</small>rohityadavmai8366@gmail.com ↗</a>
+            <a href="https://www.linkedin.com/in/rohit-kumar-yadav-380a09239/" target="_blank"><small>LINKEDIN</small>linkedin.com/in/rohit-profile ↗</a>
+            <a href="https://github.com/Rohityadav8366" target="_blank"><small>GITHUB</small>github.com/rohit ↗</a>
+            <a href="https://leetcode.com/u/Rohityadav8366/" target="_blank"><small>LEETCODE</small>leetcode.com/rohit ↗</a>
+            <a href="https://www.codechef.com/users/rohityadavmai8" target="_blank"><small>CODECHEF</small>codechef.com/rohit ↗</a>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="footer"><div>© 2026 Rohit Kumar Yadav</div><div class="footer-code">Built with Java ♥ Spring Boot</div></footer>
+<script th:src="@{/js/script.js}"></script>
+</body>
+</html>
